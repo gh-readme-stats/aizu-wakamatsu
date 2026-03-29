@@ -5,7 +5,7 @@
 **Hello, Shinchokuers!!**
 
 # stats
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=aizu-wakamatsu)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's GitHub stats](https://github-readme-stats.shion.dev/api?username=aizu-wakamatsu)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--##### note-->
 
